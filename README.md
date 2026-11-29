@@ -1,13 +1,16 @@
-# Степан Павленко
+# Степан Павленко · DELOVAR
 
-Пишу бэкенд на Python и ботов с ИИ. Учусь на 2 курсе УрФУ, «Прикладной искусственный интеллект».
+Пишу софт для людей, у которых нет времени. Автоматизирую процессы и собираю AI-агентов на Python.
+Учусь на 2 курсе УрФУ, «Прикладной искусственный интеллект».
 
-Стек: Python, FastAPI, PostgreSQL, SQLite, pytest, Docker, Telegram-боты, интеграции с CRM, RAG на языковых моделях.
+Сайт с кейсами и демо: https://delovar01.github.io
+Для работодателя: https://delovar01.github.io/cv/
 
-Ищу стажировку Python-бэкенд, удалённо или в Екатеринбурге, на неполный день.
+Стек: Python, FastAPI, pytest, SQL. Node.js для выгрузок и браузерной автоматизации. Linux-сервер, cron, git.
+
+Рассматриваю стажировки и частичную занятость в Python-бэкенде, удалённо или в Екатеринбурге.
 
 Проекты:
 - [proposal-generator-ai](https://github.com/delovar01/proposal-generator-ai): генератор коммерческих предложений с выгрузкой в PDF
-- [hr-ai-agent](https://github.com/delovar01/hr-ai-agent): ИИ-агент для HR-данных, хакатон Сбера и УрФУ
-- [ASD-Friendly-Video-Adapter](https://github.com/delovar01/ASD-Friendly-Video-Adapter): адаптирует обучающие видео для детей с РАС
+- [ASD-Friendly-Video-Adapter](https://github.com/delovar01/ASD-Friendly-Video-Adapter): адаптирует видеоуроки для детей с РАС
 - [renovation-cost-calculator](https://github.com/delovar01/renovation-cost-calculator): калькулятор стоимости ремонта для сайта
